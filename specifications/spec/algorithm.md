@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Emirates ID Number (United Arab Emirates)"
 identifier: al-imarat-raqm-al-huwiyah
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -152,5 +152,5 @@ function luhn_valid(digits):
 
 ## Source
 
-The reference implementation is section `al-imarat-raqm-al-huwiyah` of `generator/defs/al-imarat-raqm-al-huwiyah/defs/rust.rs` in the Rust
+The reference implementation is section `al-imarat-raqm-al-huwiyah` of `al-imarat-raqm-al-huwiyah/defs/rust.rs` in the Rust
 generator, emitted as the crate [`al-imarat-raqm-al-huwiyah`](https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah/tree/main/implementations/rust).

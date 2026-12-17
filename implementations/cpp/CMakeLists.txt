@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(al_imarat_raqm_al_huwiyah
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Emirates ID Number of United Arab Emirates"
   HOMEPAGE_URL "https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah/tree/main/implementations/cpp"
   LANGUAGES CXX)

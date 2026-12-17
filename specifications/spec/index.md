@@ -1,7 +1,7 @@
 ---
 title: "Specification: Emirates ID Number (United Arab Emirates)"
 identifier: al-imarat-raqm-al-huwiyah
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Emirates ID Number — رقم الهوية (Raqm Al-Huwiyah) |
 | Country | United Arab Emirates (الإمارات العربية المتحدة (Al-Imārāt Al-ʿArabiyya Al-Muttaḥida)), ISO 3166 code `AE` |
 | Slug | `al-imarat-raqm-al-huwiyah` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`al-imarat-raqm-al-huwiyah`](https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah/tree/main/implementations/rust) (Rust) |
 

@@ -1,7 +1,7 @@
 ---
 title: "Requirements: Emirates ID Number (United Arab Emirates)"
 identifier: al-imarat-raqm-al-huwiyah
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

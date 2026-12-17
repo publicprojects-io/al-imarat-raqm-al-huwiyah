@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `al_imarat_raqm_al_huwiyah`:
 
 ```sh
-zig fetch --save=al_imarat_raqm_al_huwiyah https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah/releases/download/implementations/zig/v0.1.0/al-imarat-raqm-al-huwiyah-with-zig-0.1.0.tar.gz
+zig fetch --save=al_imarat_raqm_al_huwiyah https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah/releases/download/implementations/zig/v0.1.1/al-imarat-raqm-al-huwiyah-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:
